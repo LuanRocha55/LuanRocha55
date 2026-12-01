@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://luanrocha55.github.io/"><img src="https://img.shields.io/badge/Portfólio-1c1d22?logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+  <a href="https://luanrocha55.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-1c1d22?logo=googlechrome&logoColor=white" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/luan-rocha-917415235/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.behance.net/luanrocha19"><img src="https://img.shields.io/badge/Behance-1769FF?logo=behance&logoColor=white" alt="Behance"></a>
   <a href="mailto:luan_rocha55@hotmail.com"><img src="https://img.shields.io/badge/E--mail-555?logo=maildotru&logoColor=white" alt="E-mail"></a>
