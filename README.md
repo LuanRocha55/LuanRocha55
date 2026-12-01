@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://luanrocha55.github.io/"><img src="https://img.shields.io/badge/Portfólio-1c1d22?logo=googlechrome&logoColor=white" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/luan-rocha-917415235/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.behance.net/luanrocha19"><img src="https://img.shields.io/badge/Behance-1769FF?logo=behance&logoColor=white" alt="Behance"></a>
   <a href="mailto:luan_rocha55@hotmail.com"><img src="https://img.shields.io/badge/E--mail-555?logo=maildotru&logoColor=white" alt="E-mail"></a>
@@ -31,7 +32,7 @@ O que eu gosto de fazer: interfaces bonitas **e** funcionais, com atenção a ac
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [FinRise](https://github.com/LuanRocha55/FinRise) | App de finanças pessoais gamificado, com Open Finance, análise por IA e design system próprio | React, TypeScript, Supabase, Capacitor |
+| FinRise 🔒 | App de finanças pessoais gamificado, com Open Finance, análise por IA e design system próprio. Repositório privado: mostro numa conversa | React, TypeScript, Supabase, Capacitor |
 | [Maresia 97](https://github.com/LuanRocha55/maresia-97) | Jogo de mundo aberto no navegador, com modo 3D e modo clássico 2D. [Jogar](https://luanrocha55.github.io/maresia-97/) | JavaScript, Three.js, Web Audio |
 | [Planejador de Cômodos](https://github.com/LuanRocha55/planejador-de-comodos) | Planta 2D de cômodos com móveis arrastáveis, colisão e exportação em PNG. [Abrir](https://luanrocha55.github.io/planejador-de-comodos/) | JavaScript, Tailwind |
 | [FutDashboard](https://github.com/LuanRocha55/Fut_Dashboard) | Simulador de técnico de futebol com 750+ times, motor de partidas e narração | JavaScript |
