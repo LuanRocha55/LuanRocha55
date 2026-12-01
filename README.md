@@ -1,83 +1,48 @@
-<h1 align="center">Luan Rocha – Design, Automação e Análise de Dados</h1>
+<h1 align="center">Luan Rocha</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GitHub-Portfólio-blue?logo=github" alt="GitHub Portfolio Badge">
-  <img src="https://img.shields.io/badge/Status-Ativo-brightgreen" alt="Status Badge">
+  <b>Desenvolvedor front-end e designer UI/UX</b><br>
+  Fortaleza, CE · Engenharia de Software (UniAteneu) · Design Gráfico (Estácio)
 </p>
 
 <p align="center">
-  🎨 Designer Gráfico | 💻 Estudante de Engenharia de Software<br>
-  ✍️ Especialista em Diagramação Editorial e Automação em EAD<br>
+  <a href="https://www.linkedin.com/in/luan-rocha-917415235/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.behance.net/luanrocha19"><img src="https://img.shields.io/badge/Behance-1769FF?logo=behance&logoColor=white" alt="Behance"></a>
+  <a href="mailto:luan_rocha55@hotmail.com"><img src="https://img.shields.io/badge/E--mail-555?logo=maildotru&logoColor=white" alt="E-mail"></a>
 </p>
 
 ---
 
-## 📚 Índice
+## Sobre mim
 
-- [🧠 Sobre mim](#-sobre-mim)
-- [🛠️ Ferramentas e Tecnologias](#-ferramentas-e-tecnologias)
-- [🚀 Projetos em Destaque](#-projetos-em-destaque)
-- [📘 Em constante aprendizado](#-em-constante-aprendizado)
-- [🌐 Vamos nos conectar?](#-vamos-nos-conectar)
+Venho do design gráfico e hoje construo interfaces de ponta a ponta: do layout e do design system até o código em React e TypeScript. Trabalho com diagramação de materiais de EAD e, no dia a dia, crio ferramentas internas que automatizam a produção do setor.
 
----
+O que eu gosto de fazer: interfaces bonitas **e** funcionais, com atenção a acessibilidade, consistência visual e experiência de uso.
 
-## 🧠 Sobre mim
+## Tecnologias
 
-Sou formado em **Design Gráfico** pela Estácio - CE e atualmente curso **Engenharia de Software** na UniAteneu, onde estou finalizando o segundo semestre. Atuo profissionalmente como **designer gráfico editorial** na mesma instituição, contribuindo diretamente para a Educação a Distância (EAD).
+**Front-end:** React · TypeScript · JavaScript · HTML · CSS · Tailwind CSS · shadcn/ui · Vite · Three.js
+**Back-end e dados:** Supabase (Postgres, Auth, Edge Functions) · Python (Flask, automação) · SQL
+**Mobile:** Capacitor · Flutter (básico)
+**Design:** Figma · Photoshop · Illustrator · InDesign · design systems
+**Ferramentas:** Git · GitHub Actions
 
-Tenho experiência sólida com o pacote Adobe, especialmente em projetos de **eBooks, PDFs interativos** e peças visuais para ambientes virtuais de aprendizagem. Recentemente, venho ampliando meu repertório com **tecnologias de programação e dados**, buscando unir design, automação e desenvolvimento web.
+## Projetos em destaque
 
----
+| Projeto | O que é | Stack |
+|---|---|---|
+| [FinRise](https://github.com/LuanRocha55/FinRise) | App de finanças pessoais gamificado, com Open Finance, análise por IA e design system próprio | React, TypeScript, Supabase, Capacitor |
+| [Maresia 97](https://github.com/LuanRocha55/maresia-97) | Jogo de mundo aberto no navegador, com modo 3D e modo clássico 2D. [Jogar](https://luanrocha55.github.io/maresia-97/) | JavaScript, Three.js, Web Audio |
+| [Planejador de Cômodos](https://github.com/LuanRocha55/planejador-de-comodos) | Planta 2D de cômodos com móveis arrastáveis, colisão e exportação em PNG. [Abrir](https://luanrocha55.github.io/planejador-de-comodos/) | JavaScript, Tailwind |
+| [FutDashboard](https://github.com/LuanRocha55/Fut_Dashboard) | Simulador de técnico de futebol com 750+ times, motor de partidas e narração | JavaScript |
+| [Elfo: A Trilha Sombria](https://github.com/LuanRocha55/elfo-trilha-sombria) | Jogo 3D em primeira pessoa no navegador, com história, combate e chefe | JavaScript, Three.js |
+| [League Assist](https://github.com/LuanRocha55/league-assist) | Overlay para League of Legends com timers e builds | React, TypeScript, Electron |
+| [Blue Ember](https://github.com/praedecis-labs/blue-ember) | Projeto da equipe Stellar Hub no NASA Space Apps Challenge 2026 | React, TypeScript, ASP.NET Core |
 
-## 🛠️ Ferramentas e Tecnologias
+## Fora do código
 
-### Design & Produção Gráfica
-- Adobe Photoshop
-- Adobe Illustrator
-- Adobe InDesign
-- Adobe Acrobat Pro
-
-### Desenvolvimento & Automação
-- `Python` – automação de sistemas, cálculo de matrizes, integração com Excel
-- `JavaScript` – aplicações interativas e scripts para InDesign (ExtendScript)
-- `HTML + Tailwind CSS` – interfaces visuais modernas e responsivas
-- `Power BI` – dashboards com integração de planilhas
-- `Git & GitHub` – versionamento e portfólio técnico
-- `C++` – lógica aplicada (ex: reserva de assentos em aviões)
+Participei do **NASA Space Apps Challenge 2026** em Fortaleza e faço trabalhos de design como freelancer. Também crio ferramentas internas para o setor onde trabalho, como auditoria automática de documentos e scripts para InDesign.
 
 ---
 
-## 🚀 Projetos em Destaque
-
-| Projeto                          | Descrição                                                                                   | Tecnologias              |
-|----------------------------------|---------------------------------------------------------------------------------------------|--------------------------|
-| [Sistema Linear 3x3](https://github.com/LuanRocha55/Sistema_Linear_3x3) | Solução para sistemas 3x3 com versão web interativa                                       | Python, HTML, Tailwind   |
-| [Script InDesign para Word](https://github.com/LuanRocha55)            | Automatização de estilos editoriais em projetos educacionais                              | ExtendScript (JavaScript)|
-| [AirSeat – Assentos Aéreos](https://github.com/LuanRocha55)           | Simulação de reserva de assentos em aviões com restrições por classe                      | C++                      |
-| [Calendário Acadêmico Interativo](https://github.com/LuanRocha55/calendario-academico-interativo) | Interface visual com navegação entre meses e eventos com legenda por cor         | HTML, Tailwind, JavaScript|
-
----
-
-## 📘 Em constante aprendizado
-
-Atualmente estou aprofundando meus conhecimentos em:
-
-- Desenvolvimento de aplicações com **HTML, JavaScript e Tailwind**
-- Automação de tarefas com **Python**, especialmente para uso educacional e editorial
-- Integração de **dados com Power BI**
-- Criação de scripts visuais no **Adobe InDesign**
-- Uso de **Git** para versionamento e organização de projetos
-- Conceitos fundamentais de **banco de dados** e estruturação de dados
-
----
-
-## 🌐 Vamos nos conectar?
-
-- 🔗 [LinkedIn](https://www.linkedin.com/in/luan-rocha-917415235/)
-- 🎨 [Behance](https://www.behance.net/luanrocha19)
-- 📬 **luan_rocha55@hotmail.com**
-
----
-
-<p align="center"><i>"Transformando ideias em soluções visuais e funcionais, do InDesign ao código."</i></p>
+<p align="center"><i>Do layout ao código.</i></p>
