@@ -6,6 +6,7 @@
   <a href="https://luanrocha55.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0027B8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/luanrocha55/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.behance.net/luanrocha19"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
+  <a href="https://www.instagram.com/luanrocha.dev/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="mailto:luan_rocha55@hotmail.com"><img src="https://img.shields.io/badge/E--mail-6943C8?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"></a>
 </p>
 
