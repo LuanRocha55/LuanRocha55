@@ -34,7 +34,7 @@ O que eu gosto de fazer: interfaces bonitas **e** funcionais, com atenção a ac
 |---|---|---|
 | FinRise 🔒 | App de finanças pessoais gamificado, com Open Finance, análise por IA e design system próprio. Repositório privado: mostro numa conversa | React, TypeScript, Supabase, Capacitor |
 | [Maresia 97](https://github.com/LuanRocha55/maresia-97) | Jogo de mundo aberto no navegador, com modo 3D e modo clássico 2D. [Jogar](https://luanrocha55.github.io/maresia-97/) | JavaScript, Three.js, Web Audio |
-| [Planejador de Cômodos](https://github.com/LuanRocha55/planejador-de-comodos) | Planta 2D de cômodos: arraste ou mova com as setas, desfaça e compartilhe por link, PNG ou arquivo. [Abrir](https://luanrocha55.github.io/planejador-de-comodos/) | JavaScript, Tailwind |
+| [Esquadro](https://github.com/LuanRocha55/planejador-de-comodos) | Planta 2D de cômodos com cotas: arraste ou mova com as setas, desfaça e compartilhe por link, PNG ou arquivo. [Abrir](https://luanrocha55.github.io/planejador-de-comodos/) | JavaScript, Tailwind |
 | [FutDashboard](https://github.com/LuanRocha55/Fut_Dashboard) | Simulador de técnico de futebol com 750+ times, motor de partidas e narração | JavaScript |
 | [Elfo: A Trilha Sombria](https://github.com/LuanRocha55/elfo-trilha-sombria) | Jogo 3D em primeira pessoa no navegador, com história, combate e chefe | JavaScript, Three.js |
 | [League Assist](https://github.com/LuanRocha55/league-assist) | Painel para League of Legends com atalhos: objetivos, feitiços e recargas de campeões. [Abrir](https://luanrocha55.github.io/league-assist/) | React, TypeScript, Electron |
