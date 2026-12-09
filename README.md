@@ -26,7 +26,7 @@ Engenharia de Software na UniAteneu · Design Gráfico pela Estácio
   <img src="https://skillicons.dev/icons?i=supabase,postgres,python,flask,flutter,figma,ps,ai,git,githubactions&perline=10" alt="Supabase, Postgres, Python, Flask, Flutter, Figma, Photoshop, Illustrator, Git, GitHub Actions">
 </p>
 
-Também uso shadcn/ui, Capacitor, InDesign e design systems.
+Também uso shadcn/ui, Capacitor, InDesign e design systems. Next.js em aprendizado.
 
 ## Projetos em destaque
 
@@ -35,11 +35,11 @@ Também uso shadcn/ui, Capacitor, InDesign e design systems.
     <td width="50%" valign="top">
       <img src="https://luanrocha55.github.io/assets/thove-studio.webp" alt="Visão geral do Thove Studio com as unidades e os formatos de cada uma">
       <h3>Thove Studio 🔒</h3>
-      <p>Do manual em Word ao material do EAD: e-book PDF diagramado, leitor web e pacote SCORM para o Moodle.</p>
+      <p>Do manual em Word ao material do EAD: e-book PDF diagramado, leitor web, pacote SCORM para o Moodle, audiobook, podcast e videoaula.</p>
       <p><sub>Python · FastAPI · JavaScript · C++ — código privado, demonstração numa conversa</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://luanrocha55.github.io/maresia-97/"><img src="https://luanrocha55.github.io/assets/maresia.webp" alt="Cena do jogo Maresia 97"></a>
+      <a href="https://luanrocha55.github.io/maresia-97/"><img src="https://luanrocha55.github.io/assets/maresia.webp" alt="Menu do jogo Maresia 97 sobre uma rua da cidade"></a>
       <h3><a href="https://github.com/LuanRocha55/maresia-97">Maresia 97</a></h3>
       <p>Jogo de mundo aberto no navegador, com modo 3D e modo clássico 2D. <a href="https://luanrocha55.github.io/maresia-97/">Jogar</a></p>
       <p><sub>JavaScript · Three.js · Web Audio</sub></p>
@@ -50,27 +50,27 @@ Também uso shadcn/ui, Capacitor, InDesign e design systems.
       <a href="https://luanrocha55.github.io/planejador-de-comodos/"><img src="https://luanrocha55.github.io/assets/planejador.webp" alt="Planta de um cômodo no Esquadro"></a>
       <h3><a href="https://github.com/LuanRocha55/planejador-de-comodos">Esquadro</a></h3>
       <p>Planta 2D de cômodos com cotas: arraste ou mova com as setas, desfaça e compartilhe por link, PNG ou arquivo. <a href="https://luanrocha55.github.io/planejador-de-comodos/">Abrir</a></p>
-      <p><sub>JavaScript · Tailwind</sub></p>
+      <p><sub>JavaScript · Canvas · Tailwind</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://luanrocha55.github.io/assets/futdashboard.webp" alt="Prancheta tática do FutDashboard">
-      <h3><a href="https://github.com/LuanRocha55/Fut_Dashboard">FutDashboard</a></h3>
-      <p>Simulador de técnico de futebol com mais de 750 times, motor de partidas e narração lance a lance.</p>
-      <p><sub>JavaScript · IndexedDB</sub></p>
+      <a href="https://luanrocha55.github.io/corner-tactical-manager/"><img src="https://luanrocha55.github.io/assets/futdashboard.webp" alt="Prancheta tática do Corner Tactical Manager"></a>
+      <h3><a href="https://github.com/LuanRocha55/corner-tactical-manager">Corner Tactical Manager</a></h3>
+      <p>Jogo de gerenciamento de futebol no estilo Brasfoot, com escalação, calendário, mercado e motor de partidas. <a href="https://luanrocha55.github.io/corner-tactical-manager/">Jogar</a></p>
+      <p><sub>JavaScript · Electron · IndexedDB</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://luanrocha55.github.io/assets/elfo.webp" alt="Cena do jogo Elfo: A Trilha Sombria">
+      <a href="https://luanrocha55.github.io/elfo-trilha-sombria/"><img src="https://luanrocha55.github.io/assets/elfo.webp" alt="Cena do jogo Elfo: A Trilha Sombria"></a>
       <h3><a href="https://github.com/LuanRocha55/elfo-trilha-sombria">Elfo: A Trilha Sombria</a></h3>
-      <p>Jogo 3D em primeira pessoa no navegador, com história, combate e chefe.</p>
+      <p>Jogo 3D em primeira pessoa no navegador, com história, combate e chefe. <a href="https://luanrocha55.github.io/elfo-trilha-sombria/">Jogar</a></p>
       <p><sub>JavaScript · Three.js</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://luanrocha55.github.io/league-assist/"><img src="https://luanrocha55.github.io/assets/league-assist.webp" alt="Painel do League Assist"></a>
+      <img src="https://luanrocha55.github.io/assets/league-assist.webp" alt="Painel do League Assist">
       <h3><a href="https://github.com/LuanRocha55/league-assist">League Assist</a></h3>
-      <p>Painel para League of Legends com atalhos para objetivos, feitiços e recargas. <a href="https://luanrocha55.github.io/league-assist/">Abrir</a></p>
-      <p><sub>React · TypeScript · Electron</sub></p>
+      <p>Painel para League of Legends com atalhos para objetivos, feitiços e recargas.</p>
+      <p><sub>React · TypeScript · Tailwind · Electron</sub></p>
     </td>
   </tr>
 </table>
