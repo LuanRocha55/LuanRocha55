@@ -67,9 +67,9 @@ Também uso shadcn/ui, Capacitor, InDesign e design systems. Next.js em aprendiz
       <p><sub>JavaScript · Three.js</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://luanrocha55.github.io/assets/league-assist.webp" alt="Painel do League Assist">
+      <a href="https://luanrocha55.github.io/league-assist/"><img src="https://luanrocha55.github.io/assets/league-assist.webp" alt="Painel do League Assist"></a>
       <h3><a href="https://github.com/LuanRocha55/league-assist">League Assist</a></h3>
-      <p>Painel para League of Legends com atalhos para objetivos, feitiços e recargas.</p>
+      <p>Painel para League of Legends com atalhos para objetivos, feitiços e recargas. <a href="https://luanrocha55.github.io/league-assist/">Abrir</a></p>
       <p><sub>React · TypeScript · Tailwind · Electron</sub></p>
     </td>
   </tr>
