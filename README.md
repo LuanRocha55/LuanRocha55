@@ -13,7 +13,7 @@
 
 ## Sobre mim
 
-Venho do design gráfico e hoje construo interfaces de ponta a ponta: do layout e do design system até o código em React e TypeScript. Trabalho com diagramação de materiais de EAD e, no dia a dia, crio ferramentas internas que automatizam a produção do setor.
+Venho do design gráfico e hoje construo interfaces de ponta a ponta: do layout e do design system até o código em React, TypeScript e Angular. Trabalho com diagramação de materiais de EAD e, no dia a dia, crio ferramentas internas que automatizam a produção do setor.
 
 Gosto de interfaces bonitas **e** funcionais, com atenção a acessibilidade, consistência visual e experiência de uso.
 
@@ -22,7 +22,7 @@ Engenharia de Software na UniAteneu · Design Gráfico pela Estácio
 ## Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,threejs&perline=8" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite, Three.js"><br>
+  <img src="https://skillicons.dev/icons?i=react,angular,ts,js,html,css,tailwind,vite,threejs&perline=9" alt="React, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite, Three.js"><br>
   <img src="https://skillicons.dev/icons?i=supabase,postgres,python,flask,flutter,figma,ps,ai,git,githubactions&perline=10" alt="Supabase, Postgres, Python, Flask, Flutter, Figma, Photoshop, Illustrator, Git, GitHub Actions">
 </p>
 
@@ -55,7 +55,7 @@ Também uso shadcn/ui, Capacitor, InDesign e design systems. Next.js em aprendiz
     <td width="50%" valign="top">
       <a href="https://luanrocha55.github.io/corner-tactical-manager/"><img src="https://luanrocha55.github.io/assets/futdashboard.webp" alt="Prancheta tática do Corner Tactical Manager"></a>
       <h3><a href="https://github.com/LuanRocha55/corner-tactical-manager">Corner Tactical Manager</a></h3>
-      <p>Jogo de gerenciamento de futebol no estilo Brasfoot, com escalação, calendário, mercado e motor de partidas. <a href="https://luanrocha55.github.io/corner-tactical-manager/">Jogar</a></p>
+      <p>Jogo de gerenciamento de futebol no estilo Brasfoot, com escalação, calendário, mercado, contratos, agentes livres, aposentadoria, fornada da base e motor de partidas com modelo Poisson para os jogos da IA. <a href="https://luanrocha55.github.io/corner-tactical-manager/">Jogar</a></p>
       <p><sub>JavaScript · Electron · IndexedDB</sub></p>
     </td>
   </tr>
@@ -73,9 +73,21 @@ Também uso shadcn/ui, Capacitor, InDesign e design systems. Next.js em aprendiz
       <p><sub>React · TypeScript · Tailwind · Electron</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/LuanRocha55/cambio-dashboard">Câmbio Dashboard</a></h3>
+      <p>Dashboard financeiro com cotações ao vivo de dólar, euro e bitcoin, conversor de reais e gráfico de histórico de 15 dias por moeda. <a href="https://luanrocha55.github.io/cambio-dashboard/">Abrir</a></p>
+      <p><sub>Angular · TypeScript · RxJS · API REST</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>FinRise 🔒</h3>
+      <p>App de finanças pessoais gamificado, com metas, dívidas, recompensas e escrita sensível protegida por funções no banco.</p>
+      <p><sub>React · TypeScript · Supabase · Capacitor — código privado</sub></p>
+    </td>
+  </tr>
 </table>
 
-**Também:** **FinRise** 🔒, app de finanças pessoais gamificado com Open Finance e análise por IA (React, TypeScript, Supabase, Capacitor) · **[Blue Ember](https://github.com/praedecis-labs/blue-ember)**, projeto da equipe Stellar Hub no NASA Space Apps Challenge 2026 (React, TypeScript, ASP.NET Core).
+**Também:** **[Blue Ember](https://github.com/praedecis-labs/blue-ember)**, projeto da equipe Stellar Hub no NASA Space Apps Challenge 2026 (React, TypeScript, ASP.NET Core).
 
 ## Fora do código
 
