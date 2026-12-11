@@ -13,7 +13,7 @@
 
 ## Sobre mim
 
-Venho do design gráfico e hoje construo interfaces de ponta a ponta: do layout e do design system até o código em React, TypeScript e Angular. Trabalho com diagramação de materiais de EAD e, no dia a dia, crio ferramentas internas que automatizam a produção do setor.
+Venho do design gráfico e hoje construo interfaces de ponta a ponta: do layout e do design system até o código em React e TypeScript (e Angular no Câmbio Dashboard). No Núcleo de EAD da UniAteneu, edito livros de graduação e de cursos técnicos, faço banners para o AVA e cuido do armazenamento no SharePoint. O resto que construo aqui é além das minhas demandas: curiosidade, o que aprendo na Engenharia de Software e o que aprendo em eventos e ouvindo quem sabe mais.
 
 Gosto de interfaces bonitas **e** funcionais, com atenção a acessibilidade, consistência visual e experiência de uso.
 
@@ -35,7 +35,7 @@ Também uso shadcn/ui, Capacitor, InDesign e design systems. Next.js em aprendiz
     <td width="50%" valign="top">
       <img src="https://luanrocha55.github.io/assets/thove-studio.webp" alt="Visão geral do Thove Studio com as unidades e os formatos de cada uma">
       <h3>Thove Studio 🔒</h3>
-      <p>Do manual em Word ao material do EAD: e-book PDF diagramado, leitor web, pacote SCORM para o Moodle, audiobook, podcast e videoaula.</p>
+      <p>Evolução de uma série de testes de automação da edição de livros (Prumo e companhia): do documento em Word ao e-book PDF diagramado, leitor web, pacote SCORM para o Moodle, audiobook, podcast e videoaula.</p>
       <p><sub>Python · FastAPI · JavaScript · C++ — código privado, demonstração numa conversa</sub></p>
     </td>
     <td width="50%" valign="top">
@@ -92,6 +92,6 @@ Também uso shadcn/ui, Capacitor, InDesign e design systems. Next.js em aprendiz
 
 ## Fora do código
 
-Participei do **NASA Space Apps Challenge 2026** em Fortaleza e faço trabalhos de design como freelancer. Também crio ferramentas internas para o setor onde trabalho, como auditoria automática de documentos e scripts para InDesign.
+Participei do **NASA Space Apps Challenge 2026** em Fortaleza e faço trabalhos de design como freelancer. Fora das minhas demandas, testo automações para a edição de livros, como auditoria automática de documentos e scripts de padronização para o InDesign. Contei essa história em [Como fui automatizando a edição de livros até construir o Thove](https://luanrocha55.github.io/notas/automatizando-edicao-de-livros/).
 
 <p align="center"><a href="https://luanrocha55.github.io/"><b>Ver o portfólio completo</b></a></p>
