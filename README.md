@@ -75,7 +75,7 @@ Também uso shadcn/ui, Capacitor, InDesign e design systems. Next.js em aprendiz
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://luanrocha55.github.io/cambio-dashboard/"><img src="https://image.thum.io/get/width/1200/crop/675/wait/8/https://luanrocha55.github.io/cambio-dashboard/" alt="Câmbio Dashboard com cartões de dólar, euro e bitcoin"></a>
+      <a href="https://luanrocha55.github.io/cambio-dashboard/"><img src="assets/cambio-dashboard.webp" alt="Câmbio Dashboard com cartões de dólar, euro e bitcoin"></a>
       <h3><a href="https://github.com/LuanRocha55/cambio-dashboard">Câmbio Dashboard</a></h3>
       <p>Dashboard financeiro com cotações ao vivo de dólar, euro e bitcoin, conversor de reais e gráfico de histórico de 15 dias por moeda. <a href="https://luanrocha55.github.io/cambio-dashboard/">Abrir</a></p>
       <p><sub>Angular · TypeScript · RxJS · API REST</sub></p>
