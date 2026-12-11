@@ -81,6 +81,7 @@ Também uso shadcn/ui, Capacitor, InDesign e design systems. Next.js em aprendiz
       <p><sub>Angular · TypeScript · RxJS · API REST</sub></p>
     </td>
     <td width="50%" valign="top">
+      <p align="center"><a href="https://finrise-gamma.vercel.app/"><img src="assets/finrise-painel.png" width="240" alt="Painel do FinRise no celular, com HP Financeiro e resumo do mês em dados fictícios"></a></p>
       <h3>FinRise 🔒</h3>
       <p>App de finanças pessoais gamificado, com metas, dívidas, recompensas e escrita sensível protegida por funções no banco.</p>
       <p><sub>React · TypeScript · Supabase · Capacitor — código privado</sub></p>
