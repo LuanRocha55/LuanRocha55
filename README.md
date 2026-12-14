@@ -36,7 +36,7 @@ Também uso shadcn/ui, Capacitor, InDesign e design systems. Next.js em aprendiz
       <img src="https://luanrocha55.github.io/assets/thove-studio.webp" alt="Visão geral do Thove Studio com as unidades e os formatos de cada uma">
       <h3>Thove Studio 🔒</h3>
       <p>Evolução de uma série de testes de automação da edição de livros (Prumo e companhia): do documento em Word ao e-book PDF diagramado, leitor web, pacote SCORM para o Moodle, audiobook, podcast e videoaula.</p>
-      <p><sub>Python · FastAPI · JavaScript · C++ — código privado, demonstração numa conversa</sub></p>
+      <p><sub>Python · FastAPI · JavaScript · C++ — código privado · <a href="https://thove-studio-demo.vercel.app/">Ver demo</a> (dados fictícios, somente leitura)</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://luanrocha55.github.io/maresia-97/"><img src="https://luanrocha55.github.io/assets/maresia.webp" alt="Menu do jogo Maresia 97 sobre uma rua da cidade"></a>
